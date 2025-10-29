@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>my Subscriptions Table</name>
+        <retention_policy/>
+        <source>x_snc_my_subs_my_subscriptions</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:35</sys_created_on>
+        <sys_id>8f880e4b87f03e9010884374dabb353c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>my Subscriptions Table</sys_name>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>ais_datasource_8f880e4b87f03e9010884374dabb353c</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:36</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

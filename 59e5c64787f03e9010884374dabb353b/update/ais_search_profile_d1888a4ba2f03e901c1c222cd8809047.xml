@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile">
+    <ais_search_profile action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <creator_source/>
+        <description>This is default AI Search profile for My Subs</description>
+        <exclude_from_evaluation>false</exclude_from_evaluation>
+        <genius_result_assembly/>
+        <label>my-subs Search Profile</label>
+        <name>x_snc_my_subs_ltscjlmj_search_profile</name>
+        <publish_id>8fcbd427-3f0e-4471-948d-b512599dce89</publish_id>
+        <qna_model_id/>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_search_profile</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:28</sys_created_on>
+        <sys_id>d1888a4ba2f03e901c1c222cd8809047</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>my-subs Search Profile</sys_name>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>ais_search_profile_d1888a4ba2f03e901c1c222cd8809047</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:35</sys_updated_on>
+    </ais_search_profile>
+</record_update>

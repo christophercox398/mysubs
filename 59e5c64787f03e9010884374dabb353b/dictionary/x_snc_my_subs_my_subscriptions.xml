@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9d264e4787f03e9010884374dabb359b" label="my Subscriptions" max_length="40" name="x_snc_my_subs_my_subscriptions" text_index="true" type="collection">
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Site" max_length="1024" name="site" type="url"/>
+        <element choice="1" label="Category" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Magazine" sequence="2" value="magazine"/>
+                <element inactive_on_update="false" label="Service" sequence="3" value="service"/>
+                <element inactive_on_update="false" label="Streaming" sequence="4" value="streaming"/>
+                <element inactive_on_update="false" label="Charity" sequence="1" value="charity"/>
+                <element inactive_on_update="false" label="App" sequence="0" value="app"/>
+            </choice>
+        </element>
+        <element label="Cost" max_length="40" name="cost" type="price"/>
+        <element display="true" label="Name" max_length="32" name="name" reference="core_company" type="reference"/>
+        <element choice="1" label="Occurance" max_length="40" name="occurance" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monthly" sequence="1" value="monthly"/>
+                <element inactive_on_update="false" label="Weekly" sequence="0" value="weekly"/>
+                <element inactive_on_update="false" label="Annually" sequence="2" value="annually"/>
+                <element inactive_on_update="false" label="Custom" sequence="3" value="custom"/>
+            </choice>
+        </element>
+        <element label="Renewal Date" max_length="40" name="renewal_date" type="glide_date"/>
+        <element label="Active" max_length="255" name="active" type="boolean"/>
+        <element label="Description / Notes" max_length="256" name="description_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="name"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

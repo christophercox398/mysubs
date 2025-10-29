@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <app_config display_value="My Subs App Config">59888a4b07f03e900c6cef21e3977a46</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <event_mappings/>
+        <macroponent display_value="Analytics center">88cfd0cec3302010ec37e0dd9740dde6</macroponent>
+        <macroponent_config/>
+        <name>Analytics Center Default</name>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition/>
+        <screen_type display_value="Analytics Center">0d888a4bb9f03e902d9250187e43aa3d</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>cd888a4b84f03e9028b2711c32bc8f34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Analytics Center Default</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>sys_ux_screen_cd888a4b84f03e9028b2711c32bc8f34</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:30</sys_updated_on>
+    </sys_ux_screen>
+</record_update>

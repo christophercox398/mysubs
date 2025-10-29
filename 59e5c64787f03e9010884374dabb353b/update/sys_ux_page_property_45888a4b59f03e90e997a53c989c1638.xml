@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>globalSearchDataConfigId</name>
+        <page display_value="My Subs">95888a4b86f03e9029e00239fb9c2247</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>45888a4b59f03e90e997a53c989c1638</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>sys_ux_page_property_45888a4b59f03e90e997a53c989c1638</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:29</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_snc_my_subs.95888a4b86f03e9029e00239fb9c2247.root.globalSearchDataConfigId</unique_name>
+        <value>5d888a4b50f03e9008802f2d5281693f</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=45888a4b59f03e90e997a53c989c1638"/>
+</record_update>

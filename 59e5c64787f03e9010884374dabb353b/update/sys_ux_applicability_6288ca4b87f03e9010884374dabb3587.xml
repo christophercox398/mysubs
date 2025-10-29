@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_snc_my_subs.Audience for app my-subs</api_name>
+        <description/>
+        <name>Audience for app my-subs</name>
+        <role_names/>
+        <roles>95e5c64787f03e9010884374dabb3542,19e5c64787f03e9010884374dabb355f</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>6288ca4b87f03e9010884374dabb3587</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app my-subs</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>sys_ux_applicability_6288ca4b87f03e9010884374dabb3587</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:33</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

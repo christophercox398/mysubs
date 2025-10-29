@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:33</sys_created_on>
+        <sys_id>ea88ca4b87f03e9010884374dabb35bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>now.my-subs.*.x_snc_my_subs.my_subs.admin</sys_name>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_security_acl display_value="now.my-subs.*">c5888a4bebf03e90ea84aefb23c9c53f</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ea88ca4b87f03e9010884374dabb35bb</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:33</sys_updated_on>
+        <sys_user_role display_value="x_snc_my_subs.my_subs.admin" name="x_snc_my_subs.my_subs.admin">95e5c64787f03e9010884374dabb3542</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

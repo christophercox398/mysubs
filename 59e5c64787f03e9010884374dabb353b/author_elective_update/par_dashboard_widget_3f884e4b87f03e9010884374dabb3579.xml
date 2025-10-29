@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">37884e4b87f03e9010884374dabb3560</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3f884e4b87f03e9010884374dabb3579</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_update_name>par_dashboard_widget_3f884e4b87f03e9010884374dabb3579</sys_update_name>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:38</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="My Subs">59e5c64787f03e9010884374dabb353b</application>
+        <file_path/>
+        <instance_id>66e25f822bc49d80fd0fbb4f59da15a4</instance_id>
+        <instance_name>empccox</instance_name>
+        <name>par_dashboard_widget_3f884e4b87f03e9010884374dabb3579</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">37884e4b87f03e9010884374dabb3560</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>christopher.cox</sys_created_by><sys_created_on>2025-10-29 17:26:38</sys_created_on><sys_domain>global</sys_domain><sys_id>3f884e4b87f03e9010884374dabb3579</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package><sys_policy/><sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope><sys_update_name>par_dashboard_widget_3f884e4b87f03e9010884374dabb3579</sys_update_name><sys_updated_by>christopher.cox</sys_updated_by><sys_updated_on>2025-10-29 17:26:38</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1028548589</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1de5c64787f03e9010884374dabb353d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:38</sys_created_on>
+        <sys_id>7f884e4b87f03e9010884374dabb357b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a3101e2700000001</sys_recorded_at>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:38</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>33884e4bcbf03e90aed0b1ae616e967b</update_guid>
+        <update_guid_history>33884e4bcbf03e90aed0b1ae616e967b:1028548589</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">fb884e4b87f03e9010884374dabb358f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>christopher.cox</sys_created_by>
+        <sys_created_on>2025-10-29 17:26:38</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>05507c6fa6c84914806df75f73e76944</sys_id>
+        <sys_metadata>3f884e4b87f03e9010884374dabb3579</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="My Subs" source="x_snc_my_subs">59e5c64787f03e9010884374dabb353b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="My Subs">59e5c64787f03e9010884374dabb353b</sys_scope>
+        <sys_scope_delete display_value="">5983e550d97c4eb8a7d1a6ee975a5840</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_3f884e4b87f03e9010884374dabb3579</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_3f884e4b87f03e9010884374dabb3579">7f884e4b87f03e9010884374dabb357b</sys_update_version>
+        <sys_updated_by>christopher.cox</sys_updated_by>
+        <sys_updated_on>2025-10-29 17:26:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
